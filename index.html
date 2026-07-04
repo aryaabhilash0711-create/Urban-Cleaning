@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cleaning Service Request</title>
+        <link rel="stylesheet" href="sai.css">
+
+        <style>
+           body{
+    margin:0;
+    padding:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#eef2ff,#dbeafe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:450px;
+    padding:25px;
+    border-radius:25px;
+    background:linear-gradient(135deg,#7b2ff7,#c026d3);
+    box-shadow:0 12px 30px rgba(0,0,0,0.25);
+    color:white;
+}
+
+h1{
+    text-align:center;
+    margin:0;
+    font-size:2.2rem;
+}
+
+h3,p{
+    text-align:center;
+    margin:5px 0;
+}
+
+form{
+    margin-top:20px;
+}
+
+label{
+    display:block;
+    margin:12px 0 6px;
+    font-weight:600;
+    font-size:15px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px 15px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    box-sizing:border-box;
+    font-size:15px;
+    background:#fff;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    box-shadow:0 0 10px rgba(255,255,255,0.8);
+}
+
+textarea{
+    min-height:100px;
+    resize:none;
+}
+
+button{
+    width:100%;
+    margin-top:18px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#06b6d4,#2563eb);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+button:active{
+    transform:scale(0.98);
+}
+
+::placeholder{
+    color:#777;
+}
+</style>
+    </head>
+    <body>
+        <section class="container">
+            <header>
+                <h1>🧹Urban Cleaning🧹</h1>
+                <h2> Cleaning Service Request</h2>
+    
+                <div class="receiver">
+                    Requests are sent to:<br>
+                    <strong>ksaipriyakotini@gmail.com,
+                        aryaabhilash0711@gmail.com
+                    </strong><br>
+                    📞 +918895550479,9307018635
+                </div>
+            </header>
+    
+            <section>
+                <form id="contact-Form">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <label for="number">Number</label>
+                    <input type="number" id="number" placeholder="Your number" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Your email" required>
+                    <label for="address">Address</label>
+                    <input type="text" id="address" placeholder="Address / Location" required><b>Select Services</b> 
+    
+                    <select id="service" required>
+                        <option value="">Select Service</option>
+                        <option>Plumbing</option>
+                        <option>Home Cleaning</option>
+                        <option>Electrician</option>
+                        <option>AC Repair</option>
+                    </select>
+
+                    <b>Text Box</b>
+                    <textarea id="description" rows="5" placeholder="Describe your request" required></textarea>
+    
+                    <button type="submit" id="btn">
+                        Submit Request
+                    </button>
+                </form>
+            </section>
+    
+            <footer>
+                <div id="message"></div>
+            </footer>
+        </section>
+<script src="index.js"></script>
+    
+ </body>
+</html>
